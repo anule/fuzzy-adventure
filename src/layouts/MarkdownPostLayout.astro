@@ -24,7 +24,7 @@ import { urlBuilder } from "../components/Navigation.astro";
     }
 </style>
 <BaseLayout pageTitle={frontmatter.title}>
-    <p>Published on: {frontmatter.pubDate.toString().slice(0, 10)}</p>
+    <p>Published on: {frontmatter.pubDate.toLocaleDateString().slice(0, 10)}</p>
     <p>
         <em>{frontmatter.description}</em>
     </p>
